@@ -8,7 +8,7 @@
 
 <br>
 
-## ✦ About me
+## About me
 
 > I turn ideas into live products — from the first sketch to launch.
 
@@ -35,7 +35,7 @@ Python · NumPy · pandas · data visualization · deep learning for computer vi
 **Tools**<br>
 <img src="https://skillicons.dev/icons?i=git,github,figma&theme=light" />
 
-## ✦ Contact
+## Contact
 
 <a href="mailto:birmagambetovaaltynay@gmail.com"><img src="https://img.shields.io/badge/birmagambetovaaltynay@gmail.com-f5f2ea?style=for-the-badge&logo=gmail&logoColor=4a5d4f&labelColor=f5f2ea&color=f5f2ea" /></a>
 
