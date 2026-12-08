@@ -3,7 +3,8 @@
 </p>
 
 <h3 align="center">Altynay Birmagambetova</h3>
-<p align="center"><i>Product-minded full-stack developer · building AI-powered products</i></p>
+<p align="center"><i>Full-stack developer · building AI-powered products · learning ML/AI 🌿</i></p>
+<p align="center">📍 Eskişehir, Türkiye</p>
 
 <br>
 
