@@ -5,7 +5,6 @@
 <h3 align="center">Altynay Birmagambetova</h3>
 <p align="center"><b>Full-Stack Developer</b></p>
 <p align="center"><i>building AI-powered products · Fullstack Developer</i></p>
-<p align="center">📍 Türkiye</p>
 
 <br>
 
