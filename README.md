@@ -4,7 +4,7 @@
 
 <h3 align="center">Altynay Birmagambetova</h3>
 <p align="center"><b>Full-Stack Developer</b></p>
-<p align="center"><i>building AI-powered products · learning ML/AI 🌿</i></p>
+<p align="center"><i>building AI-powered products · Fullstack Developer</i></p>
 <p align="center">📍 Türkiye</p>
 
 <br>
@@ -13,8 +13,8 @@
 
 > I turn ideas into live products — from the first sketch to launch.
 
-- 🌿 **Now** — building AI-powered web products
-- 🧠 **Learning** — ML / AI engineering at BrainCode Academy (Astana Hub)
+- 📍 **Now** — building AI-powered web products
+- 👩🏻‍💻 **Learning** — ML / AI engineering, Finance
 - 🌍 **Speaking** — Kazakh · Russian · Turkish · English
 - 🎾 **Off-screen** — tennis, chess, running club
 
