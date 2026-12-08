@@ -21,23 +21,12 @@
 
 Python · NumPy · pandas · data visualization · deep learning for computer vision
 
-## ✦ Full-Stack Toolkit
+## Tech Stack
 
-**Frontend**<br>
-<img src="https://skillicons.dev/icons?i=js,react,html,css&theme=light" />
-
-**Backend & Database**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,postgres&theme=light" />
-
-**AI / ML**<br>
-<img src="https://skillicons.dev/icons?i=python&theme=light" />
-
-**Tools**<br>
-<img src="https://skillicons.dev/icons?i=git,github,figma&theme=light" />
+JavaScript · Java · Python · React · React Native · HTML · CSS · Tailwind CSS · Node.js · REST APIs · PostgreSQL · SQL · Git · Figma
 
 ## Contact
-
-<a href="mailto:birmagambetovaaltynay@gmail.com"><img src="https://img.shields.io/badge/birmagambetovaaltynay@gmail.com-f5f2ea?style=for-the-badge&logo=gmail&logoColor=4a5d4f&labelColor=f5f2ea&color=f5f2ea" /></a>
+[📧 Email](mailto:birmagambetovaaltynay@gmail.com)
 
 <br><br>
 
