@@ -4,7 +4,6 @@
 
 <h3 align="center">Altynay Birmagambetova</h3>
 <p align="center"><b>Full-Stack Developer</b></p>
-<p align="center"><i>building AI-powered products · Fullstack Developer</i></p>
 
 <br>
 
@@ -12,12 +11,12 @@
 
 > I turn ideas into live products — from the first sketch to launch.
 
-- 📍 **Now** — building AI-powered web products
-- 👩🏻‍💻 **Learning** — ML / AI engineering, Finance
-- 🌍 **Speaking** — Kazakh · Russian · Turkish · English
-- 🎾 **Off-screen** — tennis, chess, running club
+-  **Now** — building AI-powered web products
+-  **Learning** — ML / AI engineering, Finance
+-  **Speaking** — Kazakh · Russian · Turkish · English
+- **Off-screen** — tennis, chess, running club
 
-## ✦ Currently learning
+## Currently learning
 
 Python · NumPy · pandas · data visualization · deep learning for computer vision
 
