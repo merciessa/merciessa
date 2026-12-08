@@ -13,7 +13,7 @@
 
 -  **Now** — building AI-powered web products
 -  **Learning** — ML / AI engineering, Finance
--  **Speaking** — Kazakh · Russian · Turkish · English
+-  **Speaking** — English· Kazakh · Russian · Turkish 
 - **Off-screen** — tennis, chess, running club
 
 ## Currently learning
