@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" width="100%" alt="Altynay" />
+  <img src="banner1.jpg" width="100%" alt="Altynay" />
 </p>
 
 <h3 align="center">Altynay Birmagambetova</h3>
